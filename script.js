@@ -26,8 +26,24 @@
   // Reveal sections on scroll.
   const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(el=>observer.observe(el));
   // Skill category interactions.
-  const skills={languages:'Python · SQL · data analysis · scripting · automation.',ml:'scikit-learn · PyTorch · TensorFlow · Keras · classification · time-series forecasting · gradient boosting · predictive maintenance.',genai:'LangChain · LangGraph · retrieval-augmented generation (RAG) · LLM-powered analytics · Ollama · Qwen 2.5.',data:'FastAPI · PostgreSQL · Pinecone · REST APIs · SQL ETL · data pipelines.',evaluation:'Model training and validation · baseline comparison · accuracy · recall · forecasting error analysis · rare-class evaluation · automated tests.',tools:'Git · GitHub · 23 automated tests for InsightAI · local model inference.'};
-  $$('.skill-card').forEach(btn=>btn.addEventListener('click',()=>{$$('.skill-card').forEach(x=>x.classList.remove('active'));btn.classList.add('active');$('#skill-detail').innerHTML=`<span class="eyebrow">${btn.querySelector('strong').textContent.toUpperCase()}</span><p>${skills[btn.dataset.skill]}</p>`;}));
+  const skills={
+    programming:{intro:'Programming languages I have worked with for problem-solving, scripting, application logic and data tasks.',tags:['Python','C','Java','COBOL (NTT DATA)','SQL']},
+    ml:{intro:'Machine-learning methods used for predictive modelling, pattern discovery and practical data-science problems.',tags:['scikit-learn','Supervised learning','Unsupervised learning','Classification','Regression','Time-series forecasting','Gradient boosting','Predictive maintenance','Model selection','Feature engineering']},
+    deep:{intro:'Deep-learning frameworks and neural-network approaches I have studied and worked with, including model training and evaluation.',tags:['PyTorch','TensorFlow','Keras','Neural networks','Deep-learning model training','LSTM','Transformers','Computer vision fundamentals','NLP fundamentals']},
+    genai:{intro:'Tools and concepts for building LLM-powered applications, retrieval workflows and AI assistants.',tags:['LangChain','LangGraph','RAG','LLM applications','Prompt engineering','Ollama','Qwen 2.5','Pinecone','Vector search','AI agents']},
+    data:{intro:'Working with structured data, data movement, APIs and different database approaches.',tags:['SQL','PostgreSQL','NoSQL fundamentals','Pinecone / vector database','ETL','Data cleaning','Data pipelines','REST APIs','FastAPI','Big Data fundamentals']},
+    cloud:{intro:'Tools I have explored for packaging applications, version control and cloud-based workflows.',tags:['Docker','AWS fundamentals','Git','GitHub','Application packaging','Deployment concepts']},
+    visual:{intro:'Tools for turning analysis into dashboards, interactive applications and clear business-facing insights.',tags:['Streamlit','Tableau','Power BI','Data visualisation','Interactive dashboards','Exploratory data analysis']},
+    web:{intro:'Frontend foundations for building and styling web pages and interactive user interfaces.',tags:['HTML','CSS','JavaScript','Responsive layouts','DOM interaction']},
+    tools:{intro:'Additional tools and practices used across my projects and development workflow.',tags:['Ollama','Jupyter Notebook','VS Code','Postman','Automated testing','23 tests for InsightAI','Model evaluation','Technical communication']},
+    industrial:{intro:'Enterprise and industrial programming experience, including COBOL work at NTT DATA and PLC programming in a Toyota work environment.',tags:['COBOL','PLC programming','Enterprise systems','Industrial automation fundamentals']}
+  };
+  $$('.skill-card').forEach(btn=>btn.addEventListener('click',()=>{
+    $$('.skill-card').forEach(x=>x.classList.remove('active'));
+    btn.classList.add('active');
+    const skill=skills[btn.dataset.skill];
+    $('#skill-detail').innerHTML=`<span class="eyebrow">${btn.querySelector('strong').textContent.toUpperCase()}</span><p>${skill.intro}</p><div class="skill-tags">${skill.tags.map(tag=>`<span>${tag}</span>`).join('')}</div>`;
+  }));
   // Project modals.
   const projects={
     insight:{type:'GENERATIVE AI · ANALYTICS AGENT',title:'InsightAI',description:'An AI analytics agent designed to let users explore e-commerce data using natural language. Built with LangGraph and FastAPI, connected to PostgreSQL and a local Qwen 2.5 model through Ollama. Deterministic Python calculations keep numerical answers grounded.',result:'Built around 1.56 million e-commerce records and supported by 23 automated tests.',tags:['Python','LangGraph','FastAPI','PostgreSQL','Ollama','Qwen 2.5','Automated testing']},
