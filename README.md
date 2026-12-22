@@ -1,10 +1,10 @@
-# Abhishek Pawar — AI Engineer Portfolio
+# Abhishek Pawar — Interactive AI / Data Science Portfolio
 
-A responsive, dark-themed personal portfolio built with plain HTML, CSS, and JavaScript. No build step or paid service is required.
+A responsive single-page portfolio inspired by the supplied screen recording. Includes an animated particle-network background, interactive name lettering, clickable project details, skill category interactions, responsive navigation and scroll reveals.
 
 ## Preview locally
 
-Open `index.html` in a browser. For a local development server, run:
+Open `index.html` in a browser. For best results, run a local static server from this folder:
 
 ```bash
 python -m http.server 8000
@@ -14,21 +14,13 @@ Then visit http://localhost:8000.
 
 ## Publish with GitHub Pages
 
-1. Create a public GitHub repository named `Abhishek-pawarr.github.io` (or any repository name you prefer).
-2. Upload `index.html`, `styles.css`, `script.js`, and this `README.md` to the repository root.
-3. If you used a repository other than `Abhishek-pawarr.github.io`, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. Wait for the Pages deployment to finish. Your site URL will be shown in **Settings → Pages**. For the special `username.github.io` repository, the URL is `https://Abhishek-pawarr.github.io/`.
+Upload the contents of this folder (not the enclosing folder) to the root of the `master` branch in `Abhishek-pawarr.github.io`, replacing the existing `index.html`, `styles.css`, and `script.js`. Keep the `assets` folder. In Settings → Pages, use `master` and `/ (root)` if that is the branch configured for Pages.
 
-## Before publishing
+Website: https://abhishek-pawarr.github.io/
 
-- Add a PDF CV and link it from the hero section if you want a downloadable résumé.
-- Add public GitHub repository links to each project card once you have confirmed the repositories are ready to share.
-- Review the project metrics and wording against your final CV before publishing.
-- Consider adding a professional headshot, but the site works without one.
+## Personalisation notes
 
-## Files
-
-- `index.html` — page structure and portfolio content
-- `styles.css` — dark visual design and responsive layouts
-- `script.js` — mobile navigation and current year
+- The supplied portrait is stored at `assets/abhishek.webp`.
+- Contact links use the email, LinkedIn and GitHub details previously provided.
+- Project detail pop-ups describe the projects and results previously provided. Add individual GitHub repository URLs if/when those repositories are public.
+- Only include skills and project metrics you can confidently discuss in an interview.
