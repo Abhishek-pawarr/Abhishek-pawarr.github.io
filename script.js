@@ -12,8 +12,13 @@
   window.addEventListener('pointerleave',()=>{pointer.x=-1000;pointer.y=-1000});
   function draw(){ctx.clearRect(0,0,w,h);for(let i=0;i<nodes.length;i++){const p=nodes[i];const dx=pointer.x-p.x,dy=pointer.y-p.y,dist=Math.hypot(dx,dy);if(dist<130){p.vx+=dx/dist*.0015;p.vy+=dy/dist*.0015;}p.x+=p.vx;p.y+=p.vy;p.vx*=.995;p.vy*=.995;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(77,157,255,.8)';ctx.shadowBlur=10;ctx.shadowColor='#287cff';ctx.fill();ctx.shadowBlur=0;for(let j=i+1;j<nodes.length;j++){const q=nodes[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<145){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=`rgba(55,123,255,${(1-d/145)*.27})`;ctx.lineWidth=.7;ctx.stroke();}}if(dist<130){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(pointer.x,pointer.y);ctx.strokeStyle=`rgba(103,193,255,${(1-dist/130)*.45})`;ctx.stroke();}}requestAnimationFrame(draw);}draw();
 
-  // Clicking a letter makes the whole name line orbit.
-  $$('.name-line').forEach(el=>el.addEventListener('click',()=>{el.classList.remove('spin');void el.offsetWidth;el.classList.add('spin');setTimeout(()=>el.classList.remove('spin'),1050);}));
+  // Each individual letter reacts when clicked or activated from the keyboard.
+  $$('.name-letter').forEach(letter=>{
+    const animate=()=>{letter.classList.remove('letter-shake');void letter.offsetWidth;letter.classList.add('letter-shake');};
+    letter.addEventListener('click',animate);
+    letter.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();animate();}});
+    letter.addEventListener('animationend',()=>letter.classList.remove('letter-shake'));
+  });
   // Hero icon shortcuts.
   $$('[data-scroll]').forEach(btn=>btn.addEventListener('click',()=>$(btn.dataset.scroll)?.scrollIntoView({behavior:'smooth'})));
   // Mobile navigation.
