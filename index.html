@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d18" />
+  <meta name="description" content="Portfolio of an AI Engineer and Data Scientist building practical machine learning, LLM and data products." />
+  <title>Abhishek Pawar | AI Engineer & Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Abhishek Pawar home"><span class="brand-mark">AP</span><span>abhishek<span class="muted">.ai</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+      <a class="nav-contact" href="mailto:abhipawar938@gmail.com">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-reference" id="home">
+      <canvas class="particle-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <div class="hero-overline">PORTFOLIO · 2026 · PADUA, ITALY</div>
+        <h1 class="hero-name">ABHISHEK PAWAR</h1>
+        <h2 class="hero-welcome">Welcome to My Portfolio</h2>
+        <p class="hero-subtitle">Exploring AI, Machine Learning &amp; Data Science</p>
+        <div class="hero-icons" aria-label="Artificial intelligence, machine learning and automation">
+          <span class="hero-icon" title="Artificial Intelligence">♧</span>
+          <span class="hero-icon" title="Machine Learning">▦</span>
+          <span class="hero-icon" title="Intelligent systems">ϟ</span>
+        </div>
+        <p class="hero-role">Junior Data Scientist / Machine Learning Engineer</p>
+        <p class="hero-focus">Building Intelligent Systems <i>•</i> Python <i>•</i> NLP <i>•</i> Deep Learning</p>
+        <div class="hero-cta-row"><a class="hero-cta" href="#projects">Explore my work <span>↓</span></a><a class="hero-cta hero-cta-outline" href="mailto:abhipawar938@gmail.com">Contact me <span>↗</span></a></div>
+      </div>
+      <div class="hero-scroll">SCROLL TO EXPLORE <span></span></div>
+    </section>
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="intro-content"><h2>Curious by nature.<br><span class="muted">Practical by design.</span></h2><div class="intro-text"><p>I enjoy working at the intersection of machine learning, software engineering, and real-world problem solving. My approach combines careful experimentation with an emphasis on useful, understandable systems.</p><p>I hold an MSc in Data Science from the University of Naples Federico II, graduating with <strong>110/110</strong>. My academic and project work spans industrial time-series forecasting, predictive maintenance, retrieval-augmented generation, and agentic analytics.</p><div class="fact-row"><div><strong>110/110</strong><span>Master's degree</span></div><div><strong>100K+</strong><span>Production records analysed</span></div><div><strong>23</strong><span>InsightAI automated tests</span></div></div></div></div>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <div class="section-heading"><div><div class="section-kicker">02 / SELECTED WORK</div><h2>Projects with<br><span class="muted">real-world intent.</span></h2></div><p>A selection of projects exploring forecasting, AI agents, retrieval systems, and predictive maintenance.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-top"><span class="project-index">01 — INDUSTRIAL ML</span><span class="project-arrow">↗</span></div><div class="project-art forecast-art"><div class="chart-label">FORECAST / ACTUAL</div><svg viewBox="0 0 600 190" role="img" aria-label="Illustrative time series chart"><path class="chart-grid" d="M0 40H600 M0 90H600 M0 140H600"/><path class="chart-area" d="M0 145 C35 130 45 90 85 105 S140 150 175 110 S230 60 270 82 S320 120 360 70 S410 48 450 78 S520 120 600 35 L600 190 L0 190Z"/><path class="chart-line" d="M0 145 C35 130 45 90 85 105 S140 150 175 110 S230 60 270 82 S320 120 360 70 S410 48 450 78 S520 120 600 35"/><path class="chart-dash" d="M0 150 C50 125 55 115 95 120 S150 130 180 100 S235 78 275 95 S325 105 365 85 S420 70 455 90 S525 100 600 60"/></svg><div class="chart-legend"><span><i></i> Model forecast</span><span><i></i> Baseline</span></div></div><h3>Industrial Time-Series Forecasting</h3><p>Master's thesis with industrial partner Fratelli Tanzi. Analysed 100,000+ production-batch records and benchmarked 12 statistical, machine-learning, and deep-learning models.</p><div class="metric-strip"><div><strong>85%</strong><span>lower hourly error vs ARIMA</span></div><div><strong>12</strong><span>models compared</span></div></div><div class="tag-list"><span>Python</span><span>Gradient Boosting</span><span>Time Series</span><span>Model Evaluation</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-index">02 — AGENTIC AI</span><span class="project-arrow">↗</span></div><div class="project-art agent-art"><div class="agent-center">AI<br>AGENT</div><div class="agent-chip chip-one">LANGGRAPH</div><div class="agent-chip chip-two">SQL</div><div class="agent-chip chip-three">PYTHON</div><div class="agent-chip chip-four">QWEN 2.5</div><div class="agent-ring"></div></div><h3>InsightAI — Analytics Agent</h3><p>An AI analytics agent built over 1.56M e-commerce records. Combines LangGraph orchestration and a local Qwen 2.5 model with deterministic Python calculations and a FastAPI backend.</p><div class="metric-strip"><div><strong>1.56M</strong><span>records</span></div><div><strong>23</strong><span>automated tests</span></div></div><div class="tag-list"><span>LangGraph</span><span>FastAPI</span><span>PostgreSQL</span><span>Ollama</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-index">03 — GENERATIVE AI</span><span class="project-arrow">↗</span></div><div class="project-art rag-art"><div class="doc doc-one">DOC 01</div><div class="doc doc-two">DOC 02</div><div class="doc doc-three">DOC 03</div><div class="rag-flow">··· <span>→</span> <b>RAG</b> <span>→</span> <i>ANSWER</i></div></div><h3>Retrieval-Augmented Chatbot</h3><p>A document-question-answering chatbot using retrieval-augmented generation to ground responses in relevant source material.</p><div class="tag-list"><span>LangChain</span><span>Vector Search</span><span>Pinecone</span><span>LLMs</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-index">04 — PREDICTIVE ML</span><span class="project-arrow">↗</span></div><div class="project-art maintenance-art"><div class="gauge"><div class="gauge-inner"><strong>98.2%</strong><span>ACCURACY</span></div></div><div class="pulse pulse-one"></div><div class="pulse pulse-two"></div></div><h3>Predictive Maintenance</h3><p>Built a failure-classification model using NASA turbofan engine data, with attention to the challenge of detecting rare failure events.</p><div class="metric-strip"><div><strong>98.2%</strong><span>accuracy</span></div><div><strong>74.7%</strong><span>rare-class recall</span></div></div><div class="tag-list"><span>Scikit-learn</span><span>Classification</span><span>Imbalanced Data</span></div></article>
+      </div>
+      <p class="project-note">Project metrics are based on the results and information supplied in my CV. Source-code links can be added to each project as repositories are made public.</p>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="section-kicker">03 / EXPERIENCE & EDUCATION</div><h2>Learning by<br><span class="muted">building things.</span></h2>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">EXPERIENCE</div><div class="timeline-main"><h3>Data Science / AI Intern <span>· IFAB</span></h3><p class="timeline-location">Bologna, Italy</p><p>Prepared and analysed datasets, trained and validated machine-learning models, and contributed to end-to-end pipelines from data ingestion through deployment. Presented technical findings to non-technical stakeholders.</p></div><div class="timeline-type">INTERNSHIP</div></article>
+        <article class="timeline-item"><div class="timeline-date">EXPERIENCE</div><div class="timeline-main"><h3>Data & Software Roles <span>· NTT DATA / AmeyaSmart Labs</span></h3><p>Worked with SQL-based ETL, REST APIs, and Python automation, building a foundation in data workflows and software development.</p></div><div class="timeline-type">INDUSTRY</div></article>
+        <article class="timeline-item"><div class="timeline-date">EDUCATION</div><div class="timeline-main"><h3>MSc in Data Science <span>· University of Naples Federico II</span></h3><p class="timeline-location">110/110 · Italy</p><p>Thesis research in industrial forecasting with Fratelli Tanzi, comparing statistical, machine-learning, and deep-learning approaches on production data.</p></div><div class="timeline-type">MASTER'S</div></article>
+      </div>
+    </section>
+
+    <section class="skills section-wrap" id="skills">
+      <div class="section-heading"><div><div class="section-kicker">04 / TOOLKIT</div><h2>Tools I use to<br><span class="muted">make ideas real.</span></h2></div><p>From data preparation and model evaluation to APIs, LLM orchestration, and application backends.</p></div>
+      <div class="skills-grid"><div class="skill-group"><span class="skill-number">01</span><h3>Languages & Data</h3><div class="skill-pills"><span>Python</span><span>SQL</span><span>Data Analysis</span><span>ETL</span></div></div><div class="skill-group"><span class="skill-number">02</span><h3>Machine Learning</h3><div class="skill-pills"><span>Scikit-learn</span><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Time Series</span></div></div><div class="skill-group"><span class="skill-number">03</span><h3>Generative AI</h3><div class="skill-pills"><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Ollama</span><span>Prompt Design</span></div></div><div class="skill-group"><span class="skill-number">04</span><h3>Engineering</h3><div class="skill-pills"><span>FastAPI</span><span>PostgreSQL</span><span>REST APIs</span><span>Git</span><span>Testing</span></div></div></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact"><div class="section-kicker">LET'S CONNECT</div><h2>Have a problem<br>worth <span class="gradient-text">solving?</span></h2><p>I'm looking for an entry-level opportunity where I can contribute to AI, machine learning, or data science projects while continuing to grow as an engineer.</p><a class="button button-primary contact-button" href="mailto:abhipawar938@gmail.com">Email me <span>↗</span></a><div class="contact-links"><a href="https://github.com/Abhishek-pawarr" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/abhishek-pawar-6a020b191" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Padua, Italy</span></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">AP</span><span>abhishek<span class="muted">.ai</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Abhishek Pawar</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
