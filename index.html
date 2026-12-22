@@ -27,13 +27,14 @@
       <canvas class="particle-canvas" aria-hidden="true"></canvas>
       <div class="hero-content">
         <div class="hero-overline">PORTFOLIO · 2026 · PADUA, ITALY</div>
-        <h1 class="hero-name">ABHISHEK PAWAR</h1>
+        <h1 class="hero-name" aria-label="Abhishek Pawar">ABHISHEK PAWAR</h1>
+        <p class="letter-hint">TAP A LETTER · WATCH IT ORBIT</p>
         <h2 class="hero-welcome">Welcome to My Portfolio</h2>
         <p class="hero-subtitle">Exploring AI, Machine Learning &amp; Data Science</p>
-        <div class="hero-icons" aria-label="Artificial intelligence, machine learning and automation">
-          <span class="hero-icon" title="Artificial Intelligence">♧</span>
-          <span class="hero-icon" title="Machine Learning">▦</span>
-          <span class="hero-icon" title="Intelligent systems">ϟ</span>
+        <div class="hero-icons" aria-label="Explore project categories">
+          <button class="hero-icon" type="button" data-project="1" aria-label="Open industrial machine learning project" title="Industrial ML">♧</button>
+          <button class="hero-icon" type="button" data-project="2" aria-label="Open AI agent project" title="Agentic AI">▦</button>
+          <button class="hero-icon" type="button" data-project="3" aria-label="Open generative AI project" title="Generative AI">ϟ</button>
         </div>
         <p class="hero-role">Junior Data Scientist / Machine Learning Engineer</p>
         <p class="hero-focus">Building Intelligent Systems <i>•</i> Python <i>•</i> NLP <i>•</i> Deep Learning</p>
@@ -73,6 +74,15 @@
 
     <section class="contact section-wrap" id="contact"><div class="section-kicker">LET'S CONNECT</div><h2>Have a problem<br>worth <span class="gradient-text">solving?</span></h2><p>I'm looking for an entry-level opportunity where I can contribute to AI, machine learning, or data science projects while continuing to grow as an engineer.</p><a class="button button-primary contact-button" href="mailto:abhipawar938@gmail.com">Email me <span>↗</span></a><div class="contact-links"><a href="https://github.com/Abhishek-pawarr" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/abhishek-pawar-6a020b191" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>Padua, Italy</span></div></section>
   </main>
+  <div class="project-modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close project details" data-close-modal>×</button>
+      <span class="modal-kicker">PROJECT DETAILS</span>
+      <h2 id="modal-title"></h2><div id="modal-body"></div>
+      <a class="modal-action" href="#projects" data-close-modal>Back to projects <span>↗</span></a>
+    </section>
+  </div>
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">AP</span><span>abhishek<span class="muted">.ai</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Abhishek Pawar</span></footer>
   <script src="script.js"></script>
 </body>
