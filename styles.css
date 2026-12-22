@@ -2,3 +2,38 @@
 @media(max-width:800px){nav{gap:13px}nav a{font-size:10px}.about-grid{gap:35px}.section{padding-top:85px;padding-bottom:75px}}
 @media(max-width:650px){.topbar{height:64px}.menu-toggle{display:block;margin-left:auto;margin-right:15px}.topbar nav{display:none;position:absolute;top:64px;left:0;right:0;padding:20px;background:rgba(5,8,23,.97);border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.topbar nav.open{display:flex}.topbar nav a{font-size:13px}.nav-cta{font-size:10px;padding:8px 11px}.hero{min-height:690px;padding-top:120px}.hero-name{font-size:clamp(58px,16vw,92px)}.hero-sub{max-width:340px;line-height:1.7}.orbit-icon{width:65px;height:65px}.about-grid{grid-template-columns:1fr;gap:38px}.portrait-wrap{width:240px}.about-copy{max-width:520px;margin:auto}.skills-grid{grid-template-columns:repeat(2,1fr);gap:10px}.skill-card{padding:16px;min-height:135px}.project-grid{grid-template-columns:1fr}.project-card{min-height:290px}.contact-grid{grid-template-columns:1fr}.contact-card{min-height:130px}footer{flex-wrap:wrap;gap:10px}footer p{order:3;width:100%;text-align:center}.timeline{padding-left:25px}.timeline-dot{left:-32px}.timeline-item h3 span{display:block;margin-top:5px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Final typography and portrait refinements */
+:root { --font-body: 'DM Sans', sans-serif; --font-display: 'Space Grotesk', sans-serif; }
+body { font-family: var(--font-body); font-size: 16px; line-height: 1.65; }
+.topbar nav a, .nav-cta { font-size: 13px; }
+.hero-kicker, .eyebrow { font-size: 11px; }
+.hero-sub { font-size: clamp(16px, 1.5vw, 18px); line-height: 1.7; }
+.hero-role { font-size: 16px; }
+.hero-tags { font-size: 12px; }
+.section-heading h2 { font-size: clamp(36px, 4.4vw, 50px); line-height: 1.12; }
+.section-heading p { font-size: 16px; line-height: 1.75; }
+.about-copy h3 { font-size: 27px; }
+.about-copy p, .timeline-item p, .modal-panel p { font-size: 15px; line-height: 1.8; }
+.skill-card strong { font-size: 16px; }
+.skill-card small { font-size: 13px; }
+.skill-detail p { font-size: 15px; }
+.project-card > strong { font-size: 21px; }
+.project-card p { font-size: 15px; line-height: 1.7; }
+.project-foot { font-size: 12px; }
+.timeline-item h3 { font-size: 21px; }
+.timeline-item h3 span { font-size: 14px; }
+.contact-card small { font-size: 11px; }
+.contact-card strong { font-size: 19px; }
+.portrait-wrap { width: min(100%, 350px); padding: 14px; }
+.portrait-wrap img { width: 100%; aspect-ratio: 4 / 5; object-fit: contain; object-position: center center; background: #fff; border-radius: 46% 46% 40% 40%; display: block; }
+.portrait-caption { font-size: 10px; }
+@media (max-width: 650px) {
+  body { font-size: 15px; }
+  .hero-sub { font-size: 16px; }
+  .section-heading p { font-size: 15px; }
+  .about-copy p, .timeline-item p, .project-card p { font-size: 14px; }
+  .portrait-wrap { width: min(82vw, 280px); }
+  .skill-card strong { font-size: 15px; }
+  .skill-card small { font-size: 12px; }
+}
