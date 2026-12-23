@@ -58,3 +58,6 @@ body { font-family: var(--font-body); font-size: 16px; line-height: 1.65; }
 .training-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid rgba(108,150,255,.14)}
 .training-row div{display:flex;flex-direction:column;gap:6px}.training-row strong{font:600 14px 'Space Grotesk'}.training-row small{color:#8f9fbe;font-size:11px;line-height:1.5}.training-row a{flex-shrink:0;color:#8dcaff;text-decoration:none;font-size:11px;font-weight:700}.training-row a:hover,.cert-link:hover{text-decoration:underline}
 @media(max-width:700px){.cert-grid{grid-template-columns:1fr}.cert-card{min-height:230px}.additional-training{padding:18px}.training-row{align-items:flex-start;flex-direction:column;gap:10px}}
+
+/* Project source-code link inside the detail dialog */
+.modal-source-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.1rem;padding:.7rem 1rem;border:1px solid rgba(115,155,255,.45);border-radius:999px;color:#a9c5ff;text-decoration:none;font-weight:600;transition:background .2s ease,border-color .2s ease,transform .2s ease}.modal-source-link:hover{background:rgba(95,135,255,.13);border-color:#8eafff;transform:translateY(-2px)}.modal-source-link[hidden]{display:none}
